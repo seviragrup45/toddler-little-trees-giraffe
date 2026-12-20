@@ -1,3 +1,9 @@
+"""Little Trees for a Giraffe.
+
+A toddler's vegetable negotiation in one line: broccoli is little
+trees, trees belong to giraffes, so the trade is pasta.
+"""
+
 import os
 
 ENTRY = (
